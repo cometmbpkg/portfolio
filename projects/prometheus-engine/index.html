@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prometheus Engine - Hi there! :3</title>
+<meta name="description" content="A custom game engine built on the BRUTAL C# Framework.">
+<meta name="theme-color" content="#0e1630">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Prometheus Engine - Hi there! :3">
+<meta property="og:description" content="A custom game engine built on the BRUTAL C# Framework.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hi there! :3">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prometheus Engine - Hi there! :3">
+<meta name="twitter:description" content="A custom game engine built on the BRUTAL C# Framework.">
+<link rel="stylesheet" href="../../static/css/code.css">
+<link rel="stylesheet" href="../../static/css/site.css">
+</head>
+<body class="page-project">
+<div class="backdrop" aria-hidden="true">
+  <video class="backdrop__video" autoplay muted loop playsinline disablepictureinpicture preload="auto" src="../../static/img/background.webm"></video>
+</div>
+<a class="skip" href="#main">skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../index.html">skylardev</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../../work/index.html" class="is-active">work</a>
+      <a href="../../index.html">about</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article class="project">
+  <p class="back"><a href="../../work/index.html">&larr; back to everything</a></p>
+
+  <div class="hero-media">
+    <img src="../../assets/prometheus.png" alt="Prometheus Engine" decoding="async">
+  </div>
+
+  <header class="project__head">
+    <div class="project__intro">
+      <h1 class="project__title">Prometheus Engine</h1>
+      <p class="project__pitch">A custom game engine built on the BRUTAL C# Framework.</p>
+    </div>
+
+    <aside class="facts" aria-label="Project facts">
+      <dl>
+        <div><dt>role</dt><dd>Sole Developer</dd></div>
+        <div><dt>team</dt><dd>1 (just me)</dd></div>
+        <div><dt>took</dt><dd>Ongoing</dd></div>
+        <div><dt>year</dt><dd>2026</dd></div>
+        <div><dt>made with</dt><dd class="stack">Game Development, C#, Jetbrains Rider, Git</dd></div>
+      </dl>
+    </aside>
+  </header>
+
+  <section class="block" aria-labelledby="built-title">
+    <h2 class="squiggle" id="built-title">what I did</h2>
+    <ul class="bullets bullets--large">
+      <li>The Vulkan Renderer</li>
+      <li>The Jolt Integration</li>
+      <li>The In-Project Code API</li>
+      <li>All of it that BRUTAL didn&#39;t provide.</li>
+    </ul>
+  </section>
+
+  <section class="block" aria-labelledby="writeup-title">
+    <h2 class="squiggle" id="writeup-title">how it went</h2>
+    <div class="prose">
+<p>Prometheus is an engine created out of my personal spite for Unity. I dislike many things about Unity; it's slow, it's needlessly verbose, it's buggy, and it's limiting. I aimed to fix that by making my own engine from essentially scratch.</p>
+<p>It's built on top of the open source C# framework BRUTAL, using their bindings for things like Vulkan and Jolt, but past that point it enters the territory I've written myself. Here are some of the things the engine features:</p>
+<ul>
+<li>A Lighting System that can switch both between voxel-based lighting, per-pixel lighting, and per-vertex lighting; and between voxel-based shadowing and a shadow map. It's also capable of using them concurrently. It also features voxel-based volumetric fog and voxel global illumination.</li>
+<li>An in-project scripting API that resembles Unity's almost exactly for maximum parity. (It's so close you can run actual Unity scripts in it with minimal effort!)</li>
+<li>A custom &quot;Nodebodies&quot; physics solver inspired by BeamNG.Drive's node-and-beam physics system.</li>
+<li>100% realtime raytraced audio.</li>
+<li>Support for .gltf and .fbx (more to come)</li>
+<li>A proper post-processing system that does tonemapping in the material shader for maximum performance.</li>
+</ul>
+<p>And more every two-or-so weeks whenever I find the time to work on the engine.</p>
+<p>I hope that one day, with enough work, I'll be able to ship my own game built on it. It's designed with performance ahead of everything, so the engine runs extremely fast, extremely light, and builds are even better.</p>
+<p>More Coming Soon...</p>
+
+    </div>
+  </section>
+
+
+  <p class="back back--end"><a href="../../work/index.html">&larr; back to everything</a></p>
+</article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <span class="site-footer__name">SkylarDev</span>
+    <ul class="site-footer__links">
+      <li><a href="mailto:cometdevbusiness@gmail.com">email</a></li>
+      <li><a href="https://github.com/cometmbpkg" rel="noopener">github</a></li>
+      <li><a href="https://bsky.app/profile/cometdev.bsky.social" rel="noopener">Bluesky</a></li>
+      <li><a href="https://x.com/SkylarWrites07" rel="noopener">Twitter (X)</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../../static/js/vendor/highlight.min.js" defer></script>
+<script src="../../static/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.hljs { color: #dfe6ff; background: transparent; }
+.hljs-keyword, .hljs-selector-tag, .hljs-section, .hljs-doctag { color: #8fa8f0; }
+.hljs-string, .hljs-regexp, .hljs-char.escape_, .hljs-template-tag { color: #f4a6c8; }
+.hljs-number, .hljs-literal, .hljs-symbol, .hljs-bullet { color: #ffd49a; }
+.hljs-title, .hljs-title.class_, .hljs-title.function_, .hljs-type, .hljs-built_in, .hljs-selector-class { color: #b9f0ff; }
+.hljs-attr, .hljs-attribute, .hljs-property, .hljs-name { color: #b9c8ff; }
+.hljs-variable, .hljs-params, .hljs-subst, .hljs-template-variable { color: #dfe6ff; }
+.hljs-meta, .hljs-meta .hljs-keyword { color: #a9b8e8; }
+.hljs-comment, .hljs-quote { color: #7d8bbd; font-style: italic; }
+.hljs-deletion { color: #ff9aa8; }
+.hljs-addition { color: #a6e3b0; }
+.hljs-emphasis { font-style: italic; }
+.hljs-strong { font-weight: 700; }
